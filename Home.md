@@ -6,7 +6,7 @@ Welcome to the MERN-stack wiki!
 - Open IDE: I am using Visual Studio Code
 - Clone repository locally
 - Create a new folder called MERN_SHOPPING_LIST
-- BE CAREFUL TO INSTALL EVERYTHING INSIDE THE FOLDER!!! I had to remove it.
+- BE CAREFUL TO INSTALL EVERYTHING INSIDE THE CORRECT FOLDER!!! I had to remove it.
 - Run npm install
 - Press enter filling up with entry point <server.js> author <your name> and press enter
 - Npm i express body-parser mongoose concurrently
